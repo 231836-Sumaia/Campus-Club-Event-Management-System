@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Delete Club</title>
+</head>
+<body>
+
+    <h1>Delete Club</h1>
+
+    <p>Are you sure you want to delete "{{ club.name }}"?</p>
+
+    <form method="POST">
+        {% csrf_token %}
+        <button type="submit">Yes, Delete</button>
+    </form>
+
+    <br>
+
+    <a href="{% url 'club_list' %}">Cancel</a>
+
+</body>
+</html>
