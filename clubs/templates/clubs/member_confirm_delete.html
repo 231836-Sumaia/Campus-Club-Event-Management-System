@@ -1,0 +1,16 @@
+{% extends 'clubs/base.html' %}
+
+{% block content %}
+<h2>Delete Club Member</h2>
+
+<p>Are you sure you want to remove
+    {{ member.user.username }} from {{ member.club.name }}?
+</p>
+
+<form method="POST">
+    {% csrf_token %}
+    <button type="submit">Yes, Delete</button>
+</form>
+
+<a href="{% url 'member_list' %}">Cancel</a>
+{% endblock %}

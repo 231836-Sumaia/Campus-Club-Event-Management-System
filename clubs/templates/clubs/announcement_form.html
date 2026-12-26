@@ -1,0 +1,14 @@
+{% extends 'clubs/base.html' %}
+
+{% block content %}
+<h2>Announcement Form</h2>
+
+<form method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+
+    <button type="submit">Save Announcement</button>
+</form>
+
+<a href="{% url 'announcement_list' %}">Back to Announcements</a>
+{% endblock %}

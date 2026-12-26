@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Campus Club Management System</title>
+</head>
+<body>
+
+    <h1>Campus Club & Event Management System</h1>
+
+    <nav>
+       <a href="{% url 'club_list' %}">Clubs</a> |
+       <a href="{% url 'member_list' %}">Club Members</a> |
+       <a href="{% url 'announcement_list' %}">Announcements</a>
+    </nav>
+
+    <hr>
+
+    {% block content %}
+    {% endblock %}
+
+</body>
+</html>
